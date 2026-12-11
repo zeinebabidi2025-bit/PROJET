@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="view.ConnexionController"
+      alignment="CENTER" spacing="10" prefWidth="400" prefHeight="400"
+      style="-fx-background-color: #f4f6f8;">
+
+    <padding>
+        <Insets top="30" right="60" bottom="30" left="60"/>
+    </padding>
+
+    <Label text="Connexion" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <Label text="Email"/>
+    <TextField fx:id="champEmail" promptText="exemple@mail.com"/>
+
+    <Label text="Mot de passe"/>
+    <PasswordField fx:id="champMotDePasse"/>
+
+    <Button text="Se connecter" onAction="#seConnecter" maxWidth="Infinity"
+            style="-fx-background-color: #1a73e8; -fx-text-fill: white;"/>
+
+    <Hyperlink text="Pas encore de compte ? S'inscrire" onAction="#allerInscription"/>
+
+    <Label fx:id="message" style="-fx-text-fill: red;"/>
+</VBox>

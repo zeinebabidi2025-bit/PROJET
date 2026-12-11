@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="view.InscriptionController"
+      alignment="CENTER" spacing="8" prefWidth="400" prefHeight="550"
+      style="-fx-background-color: #f4f6f8;">
+
+    <padding>
+        <Insets top="30" right="60" bottom="30" left="60"/>
+    </padding>
+
+    <Label text="Créer un compte" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <Label text="Nom"/>
+    <TextField fx:id="champNom"/>
+
+    <Label text="Prénom"/>
+    <TextField fx:id="champPrenom"/>
+
+    <Label text="Email"/>
+    <TextField fx:id="champEmail" promptText="exemple@mail.com"/>
+
+    <Label text="Mot de passe"/>
+    <PasswordField fx:id="champMotDePasse"/>
+
+    <Label text="Confirmer le mot de passe"/>
+    <PasswordField fx:id="champConfirmation"/>
+
+    <Button text="S'inscrire" onAction="#sInscrire" maxWidth="Infinity"
+            style="-fx-background-color: #1a73e8; -fx-text-fill: white;"/>
+
+    <Hyperlink text="Déjà un compte ? Se connecter" onAction="#allerConnexion"/>
+
+    <Label fx:id="message" style="-fx-text-fill: red;"/>
+</VBox>
+
+
